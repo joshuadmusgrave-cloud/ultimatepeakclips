@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PeakClips Hub - Dashboard Draft (read-only)</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 0 auto; padding: 16px; line-height: 1.45; }
+h1 { font-size: 1.5em; } h2 { font-size: 1.2em; margin-top: 28px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+.warn { background: #fff3cd; border: 1px solid #e0a800; padding: 10px; }
+.bad { background: #fde8e8; border: 1px solid #c00; padding: 10px; }
+.good { background: #e6f4ea; border: 1px solid #2a7a2a; padding: 10px; }
+.muted { color: #555; }
+code { background: #f0f0f0; padding: 0 3px; }
+</style>
+</head>
+<body>
+<h1>PeakClips Hub - Dashboard Draft (read-only)</h1>
+<p class="muted">Generated 2026-11-27 03:50 PM ET from ledger.csv, scoreboard.csv, log.md (tail), queue-state.txt, covers/, and the MrBeast work files. Nothing here is live platform data. Anything the files do not establish is marked unknown. Hyphens only.</p>
+
+<div class="warn"><strong>Data freshness warnings</strong>
+<ul>
+<li>queue-state.txt is STALE since Nov 22, 2026 (115 lines, last modified 2026-11-22 07:49 PM ET). Never quote a backlog count from it.</li>
+<li>scoreboard.csv has 249 rows, dates 2026-11-17 to 2026-11-30. Many Nov 22-27 placements are NOT in it. Its schedule map ends Nov 30 (YouTube) and Nov 27 (TikTok / Instagram).</li>
+<li>ledger.csv has 4 corrupted rows (see Data quality). 10 rows carry a platform ID with a blank platform column.</li>
+<li>covers-manifest.csv EXISTS at media/edits/work/covers-manifest.csv (189 rows) but is STALE since 2026-11-24 03:00 PM ET - it predates the 10 owed covers (Nov 26-28 videos). Covers owed are tracked from log.md, not from the manifest.</li>
+<li>Instagram scheduled posts are invisible to us: no list, no link. IG rows below come only from ledger.csv / scoreboard.csv, which stop Nov 24 / Nov 27.</li>
+<li>Slot maps lie. The YouTube grid below is file-derived only. Verify live in Studio before claiming a slot is open or filled.</li>
+</ul></div>
+
+<h2>At a glance (ledger.csv: 372 rows)</h2>
+<table>
+<tr><th>Status</th><th>Count</th><th>Platform</th><th>Count</th></tr>
+<tr><td>posted</td><td>243</td><td></td><td></td></tr><tr><td>built</td><td>40</td><td></td><td></td></tr><tr><td>scheduled</td><td>31</td><td></td><td></td></tr><tr><td>banked</td><td>25</td><td></td><td></td></tr><tr><td>processed</td><td>21</td><td></td><td></td></tr><tr><td>in-progress</td><td>5</td><td></td><td></td></tr><tr><td>built-held</td><td>2</td><td></td><td></td></tr><tr><td>000 in GTA 6</td><td>1</td><td></td><td></td></tr><tr><td>published</td><td>1</td><td></td><td></td></tr><tr><td>007 GTA 6 PC Ports</td><td>1</td><td></td><td></td></tr><tr><td> Sort Of</td><td>1</td><td></td><td></td></tr><tr><td>verified</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>YouTube</td><td>164</td></tr><tr><td></td><td></td><td>(blank)</td><td>106</td></tr><tr><td></td><td></td><td>TikTok</td><td>67</td></tr><tr><td></td><td></td><td>Instagram</td><td>24</td></tr><tr><td></td><td></td><td>youtube</td><td>8</td></tr><tr><td></td><td></td><td>2YjHr139dQo</td><td>1</td></tr><tr><td></td><td></td><td>IVAhOKovyQ8</td><td>1</td></tr><tr><td></td><td></td><td>-Wl25RCRgtM</td><td>1</td></tr>
+</table>
+<p>Rows with a platform ID: 273. Instagram rows: 24 (all posted, latest date 2026-11-24). TikTok rows: 67. YouTube rows: 172.</p>
+
+<h2>MrBeast x Whatnot - express lane (ends tonight 10:11 PM ET)</h2>
+<p><strong>6 hours 20 minutes left until the 10:11 PM ET close</strong></p>
+<p>Publish NOW, no scheduling. Platforms: TikTok, YouTube Shorts, Instagram Reels only. No Facebook. Submit each posted clip to Vyro, pin whatnot.com/invite/mrbeast, likes and comments ON. Josh wants to see each clip in chat when able.</p>
+<table>
+<tr><th>Title</th><th>File</th><th>Size</th><th>Verifier verdict</th><th>Ship state</th></tr>
+<tr><td>MrBeast Just Gave Away a Car</td><td>mrbeast-car-v1.mp4</td><td>7.5 MB</td><td>unknown - no verifier dir found</td><td>awaiting verifier</td></tr>
+<tr><td>MrBeast Is Giving Away $19,000 Jordans</td><td>mrbeast-jordans-v1.mp4</td><td>6.1 MB</td><td>FAIL</td><td>DO NOT POST</td></tr>
+<tr><td>MrBeast Is Giving Away $19,000 Jordans</td><td>mrbeast-jordans-v2.mp4</td><td>6.1 MB</td><td>PASS</td><td>READY TO POST</td></tr>
+<tr><td>MrBeast Is Giving Away a Free PS5</td><td>mrbeast-ps5-v1.mp4</td><td>11.1 MB</td><td>FAIL</td><td>DO NOT POST</td></tr>
+<tr><td>MrBeast Is Giving Away a Free PS5</td><td>mrbeast-ps5-v2.mp4</td><td>11.2 MB</td><td>unknown - no verifier dir found</td><td>awaiting verifier</td></tr>
+<tr><td>MrBeast Signed These Items Live</td><td>mrbeast-signed-v1.mp4</td><td>6.9 MB</td><td>FAIL</td><td>DO NOT POST</td></tr>
+<tr><td>MrBeast Signed These Items Live</td><td>mrbeast-signed-v2.mp4</td><td>7.0 MB</td><td>unknown - no verifier dir found</td><td>awaiting verifier</td></tr>
+<tr><td>MrBeast Is Giving Away a Switch</td><td>mrbeast-switch-v1.mp4</td><td>7.0 MB</td><td>unknown - no verifier dir found</td><td>awaiting verifier</td></tr>
+</table>
+<p>Pass: 1 - Fail: 3 - Pending: 4. Posted so far: unknown - posting is the parent's step and no posted row exists yet in ledger.csv. Do NOT post mrbeast-ps5-v1.mp4, mrbeast-jordans-v1.mp4, or mrbeast-signed-v1.mp4 (all three FAILED verification, superseded by v2 builds).</p>
+
+<h2>YouTube grid - 2-hour slots (scoreboard.csv, Nov 27-30)</h2>
+<p class="muted">Scoreboard is the only file with times. Dec 1, Dec 3, and Dec 4 slots are NOT in scoreboard.csv - they live in log.md and Studio only, so they are not drawn here. Dec 2 log-confirmed slots: Prologue gAb2hZB8qTM Dec 2, 12:00 PM (scheduled, cover saved). Jugular expected Dec 2, 4:00 PM (NOT built yet - planned, not scheduled). Tribunal expected Dec 2, 8:00 PM (NOT built yet - planned, not scheduled). Metaphor Dec 2 slots (12 PM, 4 PM, 8 PM) were pulled Nov 27 and backfilled by Prologue, Jugular, tribunal in that order.</p>
+<table>
+<tr><th>Slot (ET)</th><th>Title</th><th>Video ID</th><th>Ledger status</th><th>Link</th></tr>
+<tr><td>2026-11-27 18:00</td><td>Sell Stolen Cars for Cash in GTA 6</td><td>k-lAZ2Ngg04</td><td>posted</td><td><a href="https://youtube.com/shorts/k-lAZ2Ngg04">https://youtube.com/shorts/k-lAZ2Ngg04</a></td></tr>
+<tr><td>2026-11-27 19:00</td><td>Free Loot in Sheriff Trunks in GTA 6</td><td>E3x2M9tkCms</td><td>posted</td><td><a href="https://youtube.com/shorts/E3x2M9tkCms">https://youtube.com/shorts/E3x2M9tkCms</a></td></tr>
+<tr><td>2026-11-27 20:00</td><td>Stash the Weapon With Joey in GTA 6</td><td>hMSJAElIyZo</td><td>posted</td><td><a href="https://youtube.com/shorts/hMSJAElIyZo">https://youtube.com/shorts/hMSJAElIyZo</a></td></tr>
+<tr><td>2026-11-27 21:00</td><td>Zoom While You Aim in GTA 6</td><td>M6m9m0CNC-8</td><td>posted</td><td><a href="https://youtube.com/shorts/M6m9m0CNC-8">https://youtube.com/shorts/M6m9m0CNC-8</a></td></tr>
+<tr><td>2026-11-27 22:00</td><td>Know the Focus Colors in GTA 6</td><td>bNRpxPx7pgQ</td><td>posted</td><td><a href="https://youtube.com/shorts/bNRpxPx7pgQ">https://youtube.com/shorts/bNRpxPx7pgQ</a></td></tr>
+<tr><td>2026-11-27 23:00</td><td>Binoculars Tag Enemies in GTA 6</td><td>Gc_KwiiqW7Q</td><td>posted</td><td><a href="https://youtube.com/shorts/Gc_KwiiqW7Q">https://youtube.com/shorts/Gc_KwiiqW7Q</a></td></tr>
+<tr><td>2026-11-28 00:00</td><td>Your Door Is a Weapon in GTA 6</td><td>tTUC4nD9EIo</td><td>posted</td><td><a href="https://youtube.com/shorts/tTUC4nD9EIo">https://youtube.com/shorts/tTUC4nD9EIo</a></td></tr>
+<tr><td>2026-11-28 01:00</td><td>Your Car Drives Itself in GTA 6</td><td>Q23MAGtA_0M</td><td>posted</td><td><a href="https://youtube.com/shorts/Q23MAGtA_0M">https://youtube.com/shorts/Q23MAGtA_0M</a></td></tr>
+<tr><td>2026-11-28 02:00</td><td>Skip the Drive for $100 in GTA 6</td><td>d_kf2eR96ao</td><td>posted</td><td><a href="https://youtube.com/shorts/d_kf2eR96ao">https://youtube.com/shorts/d_kf2eR96ao</a></td></tr>
+<tr><td>2026-11-28 03:00</td><td>H Means a Free Helicopter in GTA 6</td><td>pcMoNQuXWic</td><td>posted</td><td><a href="https://youtube.com/shorts/pcMoNQuXWic">https://youtube.com/shorts/pcMoNQuXWic</a></td></tr>
+<tr><td>2026-11-28 04:00</td><td>Throw a Can to Split the Group in GTA 6</td><td>Jm0ftMCBA_E</td><td>posted</td><td><a href="https://youtube.com/shorts/Jm0ftMCBA_E">https://youtube.com/shorts/Jm0ftMCBA_E</a></td></tr>
+<tr><td>2026-11-28 18:00</td><td>Push a Flipped Car Back Over in GTA 6</td><td>2TroziKSI6k</td><td>posted</td><td><a href="https://youtube.com/shorts/2TroziKSI6k">https://youtube.com/shorts/2TroziKSI6k</a></td></tr>
+<tr><td>2026-11-28 19:00</td><td>Scan Before You Steal in GTA 6</td><td>uH_woLwffhQ</td><td>posted</td><td><a href="https://youtube.com/shorts/uH_woLwffhQ">https://youtube.com/shorts/uH_woLwffhQ</a></td></tr>
+<tr><td>2026-11-28 20:00</td><td>4 Wheels That Cost Nothing in GTA 6</td><td>ip9q8y2h9XQ</td><td>posted</td><td><a href="https://youtube.com/shorts/ip9q8y2h9XQ">https://youtube.com/shorts/ip9q8y2h9XQ</a></td></tr>
+<tr><td>2026-11-28 21:00</td><td>Switch Characters Anytime in GTA 6</td><td>O2vsw3ntfgY</td><td>posted</td><td><a href="https://youtube.com/shorts/O2vsw3ntfgY">https://youtube.com/shorts/O2vsw3ntfgY</a></td></tr>
+<tr><td>2026-11-28 22:00</td><td>4 Money Rules Nobody Reads in GTA 6</td><td>e-TFOlAmKFw</td><td>posted</td><td><a href="https://youtube.com/shorts/e-TFOlAmKFw">https://youtube.com/shorts/e-TFOlAmKFw</a></td></tr>
+<tr><td>2026-11-28 23:00</td><td>3 Rules the Game Barely Explains in GTA 6</td><td>a7g7mnwUdUA</td><td>posted</td><td><a href="https://youtube.com/shorts/a7g7mnwUdUA">https://youtube.com/shorts/a7g7mnwUdUA</a></td></tr>
+<tr><td>2026-11-29 00:00</td><td>Knives Show Their Flight Path in GTA 6</td><td>31QD_pHEGvc</td><td>posted</td><td><a href="https://youtube.com/shorts/31QD_pHEGvc">https://youtube.com/shorts/31QD_pHEGvc</a></td></tr>
+<tr><td>2026-11-30 10:00</td><td>Fix These Settings First in GTA 6</td><td>NEYkrbHlWiw</td><td>posted</td><td><a href="https://youtube.com/shorts/NEYkrbHlWiw">https://youtube.com/shorts/NEYkrbHlWiw</a></td></tr>
+<tr><td>2026-11-30 14:00</td><td>3 Guns You Keep Forever in GTA 6</td><td>8DWE2endI7o</td><td>posted</td><td><a href="https://youtube.com/shorts/8DWE2endI7o">https://youtube.com/shorts/8DWE2endI7o</a></td></tr>
+</table>
+
+<h2>TikTok - hourly (scoreboard.csv, Nov 27 and later)</h2>
+<table>
+<tr><th>Slot (ET)</th><th>Title</th><th>Post ID</th><th>Ledger status</th><th>Link</th></tr>
+<tr><td>2026-11-27 18:00</td><td>Scan Before You Steal in GTA 6</td><td>7710901666366737677</td><td>posted</td><td><a href="https://www.tiktok.com/@ultimatepeakclips/video/7710901666366737677">https://www.tiktok.com/@ultimatepeakclips/video/7710901666366737677</a></td></tr>
+<tr><td>2026-11-27 20:00</td><td>4 Wheels That Cost Nothing in GTA 6</td><td>7710904446280125709</td><td>posted</td><td><a href="https://www.tiktok.com/@ultimatepeakclips/video/7710904446280125709">https://www.tiktok.com/@ultimatepeakclips/video/7710904446280125709</a></td></tr>
+</table>
+<h3>TikTok drafts queue - 26 drafts, resume order from log.md</h3>
+<p class="muted">Convert into the next open HOURLY slots in queue order. Pre-set draft times are superseded. Existing scheduled posts never move. Stop after three consecutive refusals. The cap toast is inconsistent - try scheduling, fall back to draft only if refused. Realism (1608770347782) and sales (1608976286726) both aimed at Dec 3, 4:00 AM but cuts holds that slot as a post - re-aim both at conversion. Metaphor Brief 2 and Brief 3 TikTok drafts were DELETED in the Nov 27 v1 pull - do not re-add them.</p>
+<table>
+<tr><th>#</th><th>Draft</th><th>Draft ID</th></tr>
+<tr><td>1</td><td>T5G Real</td><td>1604532357638</td></tr><tr><td>2</td><td>T5G Sky and Sea</td><td>1604532358918</td></tr><tr><td>3</td><td>T5G Physics</td><td>1602963821062</td></tr><tr><td>4</td><td>T5G Car Systems</td><td>unknown</td></tr><tr><td>5</td><td>Key cloner</td><td>unknown</td></tr><tr><td>6</td><td>Satan</td><td>1604864246022</td></tr><tr><td>7</td><td>Hunger Games</td><td>1604864264198</td></tr><tr><td>8</td><td>Pennywise</td><td>1600158178054</td></tr><tr><td>9</td><td>funny3</td><td>1602351169542</td></tr><tr><td>10</td><td>funny4</td><td>1604466126598</td></tr><tr><td>11</td><td>jewelry</td><td>1604466163718</td></tr><tr><td>12</td><td>Chapter 1 pack</td><td>1605081907206</td></tr><tr><td>13</td><td>wanted</td><td>1605081920006</td></tr><tr><td>14</td><td>3 Guns</td><td>1605631075590</td></tr><tr><td>15</td><td>chapters</td><td>1606211308038</td></tr><tr><td>16</td><td>PC date</td><td>1606211322630</td></tr><tr><td>17</td><td>burned house</td><td>1602381452038</td></tr><tr><td>18</td><td>Horsemen</td><td>1606211357958</td></tr><tr><td>19</td><td>tut45</td><td>unknown</td></tr><tr><td>20</td><td>zx chaos</td><td>unknown</td></tr><tr><td>21</td><td>zx planes</td><td>unknown</td></tr><tr><td>22</td><td>tut85-89</td><td>fresh uploads, not drafts</td></tr><tr><td>23</td><td>Pilot 1 v2</td><td>1607139600134</td></tr><tr><td>24</td><td>Patch</td><td>1606306764294</td></tr><tr><td>25</td><td>eggs5</td><td>1607644856070</td></tr><tr><td>26</td><td>realism</td><td>1608770347782</td></tr><tr><td>27</td><td>sales</td><td>1608976286726</td></tr><tr><td>28</td><td>Your Free Jet Ski</td><td>unknown</td></tr>
+</table>
+
+<h2>Instagram - scheduled posts (ledger + scoreboard only)</h2>
+<p class="muted">Ledger IG rows end Nov 24 (24 rows, all posted). Scoreboard IG rows end Nov 27 (24 rows). Scheduled IG posts for Dec 1-5 live in Business Suite only - no list, no link, no ID in any file. What is owed and known from log.md:</p>
+<ul>
+<li>Prologue Reel: NOT scheduled. Reels composer upload stalled at 0% for 8 minutes, no error (Nov 27, 2:47-2:56 PM). Target slot Sat Dec 5, 10:00 AM ET, still empty. Retry parked until after the MrBeast window.</li>
+<li>Cheats Reel: scheduled Dec 5, 8:00 AM (post 2338184390086757).</li>
+<li>Cuts Reel: scheduled Dec 5, 12:00 AM (post 2197382791663528).</li>
+<li>Metaphor v1 IG posts were DELETED in the Nov 27 pull (1923014308689908, 2191833011543408, 2585467025212261). No Metaphor IG posts remain.</li>
+<li>New rule (Nov 27, 2:58 PM): Instagram and Facebook are scheduled SEPARATELY. IG scheduled posts do NOT cross-post to Facebook.</li>
+</ul>
+
+<h2>Facebook - Ultimate Peak Clips Page (1498270560034712)</h2>
+<div class="bad"><strong>BLOCKED - Page writes rate-limited since Nov 27, 2:30 PM.</strong> The block hits Josh too. Facebook scheduling is paused until it clears.</div>
+<ul>
+<li>Back catalog: 124 videos to schedule hourly as Reels, newest first, Nov 27 2:00 PM through Dec 2, 5:00 PM. 17 done, about 106 remain unscheduled. Resume in smaller batches once the limit clears, checking the Page first so nothing double-posts.</li>
+<li>Held for later: eggs7, 3 Rules, Bigfoot - add once they air. Peanut pilot 2 excluded (Peanut cancelled Nov 24).</li>
+<li>New videos: schedule to Facebook SEPARATELY from Instagram once the block clears. Caption = title + #GTA6 #GTA6Tips #GrandTheftAuto6.</li>
+<li>Carve-out: MrBeast clips do NOT go to Facebook (campaign platforms only). Metaphor clips do NOT go to Facebook (campaign platforms only).</li>
+<li>Never post PeakClips content to the Quill and Crown Page (1202422022959143) or Josh's personal profile.</li>
+</ul>
+
+<h2>Covers owed - 10 (PNGs rendered, in covers/)</h2>
+<p class="muted">The Nov 26 catch-up job failed (Vicki upload failed twice, then a google.com/sorry reCAPTCHA). Re-test Vicki first in a fresh session, stop if it fails again. Covers have saved cleanly in fresh sessions since.</p>
+<table>
+<tr><th>Video</th><th>Video ID</th><th>Slot</th></tr>
+<tr><td>Vicki</td><td>I0IOX8tXeW4</td><td>Dec 1, 8:00 AM</td></tr><tr><td>eggs2 - 3 Dark Secrets</td><td>BuxyPyWUX1o</td><td>Dec 2, 10:00 PM</td></tr><tr><td>eggs3 - Aliens</td><td>Kt-jZVBdPrM</td><td>published Nov 26, 4:00 PM</td></tr><tr><td>eggs4 - 4 Ocean Secrets</td><td>Jq_Zb5MzKZ8</td><td>Nov 26, 8:00 PM</td></tr><tr><td>eggs5 - 4 Movie Secrets</td><td>fkkiuJ2cOCY</td><td>Nov 27, 6:00 AM</td></tr><tr><td>eggs6 - 4 Strangest Encounters</td><td>S_jHnIgu5ZI</td><td>Nov 27, 10:00 AM</td></tr><tr><td>eggs7 - 4 Hidden Finds</td><td>garXNBJ2Yuo</td><td>Nov 27, 2:00 PM</td></tr><tr><td>Bigfoot</td><td>vjlwFbc1y58</td><td>Nov 27, 8:00 PM</td></tr><tr><td>QR code</td><td>BWtFDrSRz4Y</td><td>Nov 28, 12:00 PM</td></tr><tr><td>ps39</td><td>TOYBUTJo9iw</td><td>Nov 28, 4:00 PM</td></tr>
+</table>
+<p>Covers on disk: 77 files in covers/, 21 in covers/scheduled/. covers-manifest.csv: exists, 189 rows, last modified 2026-11-24 03:00 PM ET - STALE, predates the 10 owed covers.</p>
+
+<h2>Verification queue</h2>
+<ul>
+<li>MrBeast: PS5 v2 verifier pending, car v1 verifier pending, Switch v1 verifier pending, signed v2 verifier pending (signed v1 FAILED, v2 built). Jordans v2 PASSED. Jordans v1, PS5 v1, and signed v1 FAILED (subtitle accuracy) - do not post.</li>
+<li>Metaphor Heismay v3 (57.6s, built Nov 27): self-gate PASS, independent verifier NOT run yet - verifier was closed mid-run by the MrBeast pause. Must be re-spawned from scratch on resume.</li>
+<li>Metaphor v3s need Josh's explicit approval before scheduling (approval gate). Auto-approval does NOT apply to them.</li>
+</ul>
+
+<h2>Parked work (resume after the MrBeast window closes)</h2>
+<ul>
+<li><strong>Metaphor v3s first:</strong> Heismay v3 verifier, then Awakening v3 (not started - ending must play through, sentence finishes; same title cards; subtitles), then Switch 2 v3 (not started - subtitles only, same cut as v2).</li>
+<li><strong>Jugular second:</strong> "Find the Ocelot Jugular in GTA 6". Part-built: VO take 3 done, jugular-m.ass written, title card done, jugular_final.py and jugular_gate.py written. Still owed: boundary verification frames, jugular_build.py (not written), render, gates, neon cover, independent verifier, log entries, ledger row. Expected slot Dec 2, 4:00 PM (parent confirms live).</li>
+<li><strong>Tribunal (re-angled Brief 1):</strong> "Rockstar Revealed GTA 6 Online in Court". Not built. Expected slot Dec 2, 8:00 PM. Hard caveat: NOT a launch spec - do not state 32 players as a confirmed fact.</li>
+<li><strong>Boomstick thread 16 (meteorites):</strong> held until the money pack publishes Dec 2, 8:00 AM.</li>
+</ul>
+
+<h2>X - manual uploads (Josh)</h2>
+<p>X is NOT in the automated pipeline. Josh uploads to X himself. No X data exists in any project file, so every X cell is unknown until he reports a post. The hub must carry an X column per video with three states only: not posted, posted (link, when Josh gives it), not for X. Nothing here may auto-mark X as done.</p>
+<table>
+<tr><th>Video</th><th>X state</th><th>X link</th></tr>
+<tr><td>All videos</td><td>unknown</td><td>unknown</td></tr>
+</table>
+
+<h2>What is owed - single checklist</h2>
+<ul>
+<li>MrBeast: post each verified clip NOW (TikTok / YouTube Shorts / Instagram Reels), submit to Vyro, pin whatnot.com/invite/mrbeast, show each clip to Josh in chat. Deadline tonight 10:11 PM ET.</li>
+<li>Prologue Instagram Reel (Dec 5, 10:00 AM) - retry Reels composer after the MrBeast window.</li>
+<li>Prologue Facebook Reel - once the Page block clears.</li>
+<li>10 covers (list above).</li>
+<li>26 TikTok drafts to convert in queue order.</li>
+<li>About 106 Facebook back-catalog Reels once the block clears.</li>
+<li>Heismay v3 verifier + Josh approval; Awakening v3; Switch 2 v3.</li>
+<li>Jugular build + verification; tribunal build + verification.</li>
+<li>Duplicate title awaiting Josh: sales MGUKL2Jd5_A (Dec 1, 10:00 PM) vs DpGrAAC9t2k (Dec 3, 6:00 AM), both "GTA 6 Made $3.79 Billion in One Day". Retitle needs his word.</li>
+<li>Ledger repair: 4 corrupted rows, 106 blank-platform rows, 3 rows with a video ID in the platform column, 8 lowercase "youtube" rows.</li>
+<li>Scoreboard backfill: Nov 22-27 placements missing.</li>
+</ul>
+
+<h2>Data quality - ledger.csv defects (exact)</h2>
+<table>
+<tr><th>Ledger line</th><th>File</th><th>Defect</th></tr>
+<tr><td>286</td><td>upc-60s-jewelry-v1.mp4</td><td>extra columns: [&#x27;2026-11-23&#x27;]</td></tr><tr><td>306</td><td>upc-patch1-v1.mp4</td><td>status holds title text: &#x27;published&#x27; / date holds: &#x27;2026-11-23&#x27;</td></tr><tr><td>340</td><td>upc-pcports-v1.mp4</td><td>extra columns: [&#x27;2026-11-26&#x27;]</td></tr><tr><td>354</td><td>upc-pcport-v1.mp4</td><td>extra columns: [&#x27;2026-11-27&#x27;]</td></tr>
+</table>
+<p>Blank platform with a platform ID: 10 rows (YouTube IDs sitting in platform_id with no platform label, e.g. vP7WpthzwBo, DpGrAAC9t2k, wzDr4eg1WdY). Lowercase "youtube" platform rows: 8. These are why the hub must repair the ledger before trusting its counts.</p>
+
+<p class="muted">End of draft. Sources: ledger.csv (372 rows), scoreboard.csv (249 rows), log.md (1542 lines, tail read), queue-state.txt (115 lines, stale Nov 22), covers/ (77 files), media/edits/mrbeast-*.mp4 (8 files). Generated by hub-generate.py - re-run it to refresh. This page is a draft, not the hub.</p>
+</body>
+</html>
